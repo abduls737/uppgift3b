@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Supportformulär</title>
+</head>
+
+<body>
+
+    <!-- Huvudrubrik och en kort text som förklarar vad formuläret är till för. -->
+    <h1>Supportformulär</h1>
+    <p>Här kan du skicka ett ärende till vår supportavdelning.</p>
+
+    <!-- Formuläret skickar informationen med POST till sidan som tar emot uppgifterna. -->
+    <form method="post" action="https://swplayground.ltu.se/resources/parse_form.php">
+
+        <!-- Textfält där användaren skriver sitt namn. -->
+        <p>
+            <label for="namn">Ditt namn:</label><br>
+            <input type="text" id="namn" name="namn">
+        </p>
+
+        <!-- Textfält för telefonnummer. -->
+        <p>
+            <label for="telefon">Telefon:</label><br>
+            <input type="text" id="telefon" name="telefon">
+        </p>
+
+        <!-- Här väljer användaren hur hög prioritet ärendet ska ha. -->
+        <p>
+            <label for="prioritet">Prioritet:</label><br>
+            <select id="prioritet" name="prioritet">
+                <option value="1">Låg</option>
+                <option value="2">Normal</option>
+                <option value="3">Hög</option>
+            </select>
+        </p>
+
+        <!-- Radioknappar används eftersom bara en ort ska kunna väljas. -->
+        <p>
+            Tilldela till ort:<br>
+
+            <input type="radio" id="gbg" name="ort" value="gbg">
+            <label for="gbg">Göteborg</label><br>
+
+            <input type="radio" id="sthlm" name="ort" value="sthlm">
+            <label for="sthlm">Stockholm</label><br>
+
+            <input type="radio" id="ume" name="ort" value="ume">
+            <label for="ume">Umeå</label><br>
+
+            <input type="radio" id="lule" name="ort" value="lule">
+            <label for="lule">Luleå</label>
+        </p>
+
+        <!-- En lista där användaren väljer vilken kategori ärendet tillhör. -->
+        <p>
+            <label for="kategori">Kategori:</label><br>
+            <select id="kategori" name="kategori">
+                <option value="fakt">Fakturering</option>
+                <option value="net">Internet</option>
+                <option value="tel">Telefoni</option>
+                <option value="epost">E-post</option>
+            </select>
+        </p>
+
+        <!-- Ett kort textfält för ärendets rubrik. -->
+        <p>
+            <label for="rubrik">Rubrik:</label><br>
+            <input type="text" id="rubrik" name="rubrik">
+        </p>
+
+        <!-- Textarea används eftersom beskrivningen kan innehålla mer text. -->
+        <p>
+            <label for="beskrivning">Beskrivning:</label><br>
+            <textarea id="beskrivning" name="beskrivning" rows="10" cols="40"></textarea>
+        </p>
+
+        <!-- Submit skickar formuläret och Reset tömmer formulärets fält. -->
+        <p>
+            <input type="submit" name="skicka" value="Submit">
+            <input type="reset" value="Reset">
+        </p>
+
+    </form>
+
+</body>
+</html>
